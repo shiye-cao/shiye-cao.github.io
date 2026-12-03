@@ -30,9 +30,7 @@ latest_posts:
 
 I am a Ph.D. candidate in the Department of Computer Science at Johns Hopkins University, co-advised by [Dr. Chien-Ming Huang](https://www.cs.jhu.edu/~cmhuang/) and [Dr. Anqi Liu](https://anqiliu-ai.github.io/). 
 
-My research centers on developing conversational capabilities that enable robots to communicate naturally, effectively, and robustly as they work alongside people in their daily lives. Toward this goal, I empower stakeholders to author meaningful conversational activities, improve human-robot conversational dynamics, and repair conversational breakdowns. To test these ideas in the real world, I design, develop, and deploy generative AI–powered social robots in homes, studying how robots can support early language development, sustain engagement, and fit into family routines for children with diverse needs and capabilities.
-
-My past work on human-AI interaction examined how factors like uncertainty communication and time pressure shape people's reliance on AI during assisted decision-making.
+My research focuses on designing and integrating AI-powered agents to provide sustained assistance in people's everyday lives. For instance, I design, develop, and deploy social robots for children’s language development, voice assistants for older adult's personal health management, and virtual assistants for decision support. Taking a human-centered approach, I develop computational methods and tools to make AI assistance more personalized, seamless, and privacy-aware, drawing on empirical analysis of human-human interaction, participatory design with users and stakeholders, and observations from user studies and field deployments.
 
 <div style="margin: 1.5rem 0 0; padding: 0.75rem 1rem; background: rgba(232,134,42,0.08); border-radius: 4px;">
   📣 I am on the job market for tenure-track faculty and postdoctoral positions in the U.S. with start dates beginning Fall 2027!
